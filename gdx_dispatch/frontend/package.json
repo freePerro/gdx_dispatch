@@ -30,7 +30,7 @@
     "@capacitor/android": "^8.5.2",
     "@capacitor/app": "^8.1.2",
     "@capacitor/camera": "^8.2.5",
-    "@capacitor/cli": "^8.5.2",
+    "@capacitor/cli": "^8.7.2",
     "@capacitor/core": "^8.5.2",
     "@capacitor/geolocation": "^8.2.3",
     "@capacitor/network": "^8.0.1",
